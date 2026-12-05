@@ -1,0 +1,5 @@
+[console_scripts]
+mock_nav2_server = helpers.mock_nav2_server:main
+mock_sensors = helpers.mock_sensors:main
+nav2_commander_task = helpers.nav2_commander_task:main
+vision_control = helpers.Vision_control_starter:main
