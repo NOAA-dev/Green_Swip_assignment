@@ -44,6 +44,24 @@ A ROS 2 workspace with three independently launched modules:
 
 Module B also needs an input video. The default path expects it at `src/sample_path.mp4`.
 
+ 
+## Node reference: Modules B and C
+ 
+| Item | `Vision_control_starter.py` (B) | `nav2_commander_task.py` (C) |
+|---|---|---|
+| Executable | `vision_control` | `nav2_commander_task` |
+| Node name | `vision_control_node` | `basic_navigator` (`BasicNavigator` default) |
+| Purpose | Follows a green target in a video | Sends a 3-waypoint mission and handles aborts |
+| Input | Video file, `/manual_override` | Waypoint parameters, `/pause_nav` |
+| Subscribes | `/manual_override` (`std_msgs/Bool`) | `/pause_nav` (`std_msgs/Bool`) |
+| Publishes | `/cmd_vel` (`geometry_msgs/Twist`) | No application topics of its own |
+| Action client | None | `follow_waypoints` (`nav2_msgs/action/FollowWaypoints`), through `BasicNavigator` |
+| Parameters (code defaults) | `video_path` = `sample_path.mp4`, `max_linear_vel` = 0.5, `max_angular_vel` = 0.8 | `waypoint_1` to `waypoint_3` = `[0.0, 0.0, 0.0]` as `[x, y, yaw]`; overridden by the launch file |
+| Execution | Frame timer at 30 Hz, watchdog timer every 0.05 s | Loops until the task completes |
+| Control logic | Deadband 0.08, `KP` 1.5, speed reduces with turn rate, per-frame change limited | Builds poses in the `map` frame and starts waypoint following |
+| Safety behaviour | Zero command on override, video end, lost target or 0.4 s frame timeout | Logs a warning and cancels the task on `/pause_nav` = `true` |
+| Output | `/cmd_vel` and an annotated OpenCV window | Logs the waypoints and the result (succeeded, canceled or failed) |
+
 ## Prerequisites
 
 - A ROS 2 installation with `colcon` and `rosdep`
