@@ -214,5 +214,4 @@ The mission takes only about 7.5 s, so have this command ready before launching.
 
 #### Assumptions
 - The footprint is centred on the base frame. If the base frame is the rear axle, shift the x values.
-- The Smac plugin name uses the Humble/Jazzy form, nav2_smac_planner/SmacPlannerHybrid. Newer releases use ::.
 - The mock server only moves a simulated pose toward each waypoint, ignores heading and stops about 1.7 % short of each target. That is how the provided mock works.
