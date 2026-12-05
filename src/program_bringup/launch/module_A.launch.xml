@@ -1,0 +1,26 @@
+<launch>
+  <arg name="ekf_config"
+       default="$(find-pkg-share program_bringup)/config/ekf_buggy.yaml"
+       description="Path to the EKF parameter YAML"/>
+
+  <arg name="rviz_config"
+     default="$(find-pkg-share program_bringup)/config/default.rviz"
+     description="Path to the rviz default file"/>
+
+  <!-- This file launches the mock sensor and ekf localization nodes,  mock sensor gives odometery and imu data ,
+    ekf filters it and publishes odometery and tf link 
+    imu static link is also added as it was not present -->
+
+    
+  <node pkg="helpers" exec="mock_sensors" name="mock_sensor_publisher" output="screen"/>
+
+  <node pkg="tf2_ros" exec="static_transform_publisher" name="imu_static_tf"
+        args="--frame-id base_link --child-frame-id imu_link"/>
+
+  <node pkg="robot_localization" exec="ekf_node" name="ekf_filter_node" output="screen">
+    <param from="$(var ekf_config)"/>
+  </node>
+
+  <node pkg="rviz2" exec="rviz2" args="-d $(var rviz_config)" />
+
+</launch>
