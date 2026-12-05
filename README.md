@@ -25,9 +25,6 @@ A ROS 2 workspace with three independently launched modules:
     │   ├── resource/
     │   │   └── helpers                   # ament index marker
     │   ├── test/
-    │   │   ├── test_copyright.py         # Currently skipped
-    │   │   ├── test_flake8.py
-    │   │   └── test_pep257.py
     │   ├── package.xml
     │   ├── setup.cfg
     │   └── setup.py                      # Defines the executables
