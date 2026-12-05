@@ -16,6 +16,8 @@
 
   <node pkg="tf2_ros" exec="static_transform_publisher" name="imu_static_tf"
         args="--frame-id base_link --child-frame-id imu_link"/>
+        
+  <node pkg="tf2_ros" exec="static_transform_publisher" name="map_to_odom_tf" args="--frame-id map --child-frame-id odom"/>
 
   <node pkg="robot_localization" exec="ekf_node" name="ekf_filter_node" output="screen">
     <param from="$(var ekf_config)"/>

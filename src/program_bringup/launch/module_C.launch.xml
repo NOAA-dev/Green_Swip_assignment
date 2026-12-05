@@ -1,0 +1,25 @@
+<launch>
+    
+  <arg name="params_file"
+       default="$(find-pkg-share program_bringup)/config/nav2_params_snippet.yaml"/>
+
+  <arg name="rviz_config"
+     default="$(find-pkg-share program_bringup)/config/default.rviz"
+     description="Path to the rviz default file"/>
+
+
+  <node pkg="rviz2" exec="rviz2" args="-d $(var rviz_config)" />
+
+  <node pkg="helpers" exec="mock_nav2_server" name="mock_nav2_server" output="screen">
+    <param name="params_file" value="$(var params_file)"/>
+  </node>
+
+  <node pkg="tf2_ros" exec="static_transform_publisher" name="map_to_odom_tf" args="--frame-id map --child-frame-id odom"/>
+
+  <node pkg="helpers" exec="nav2_commander_task" output="screen">
+    <param name="waypoint_1" value="[-4.0, 4.0, 1.57]"/>
+    <param name="waypoint_2" value="[5.0, 7.0, -1.57]"/>
+    <param name="waypoint_3" value="[-4.0, -3.0, 0.0]"/>
+  </node>
+
+</launch>
