@@ -1,4 +1,4 @@
-# Autonomy Sprint: ROS 2 Workspace
+# GREENSWIP Autonomy Sprint: ROS 2 Workspace
 
 A ROS 2 workspace with three independently launched modules:
 
@@ -196,12 +196,3 @@ The mission takes only about 7.5 s, so have this command ready before launching.
 - Motion is a simple interpolation toward each waypoint, with a fixed time per waypoint. There is no obstacle avoidance, kinematic constraint or arrival tolerance check.
 - Waypoint yaw is shown on the markers' pose but is not simulated in the robot motion.
 - The footprint moves with the simulated position but does not rotate.
-
-## Tests
-
-```bash
-colcon test --packages-select helpers
-colcon test-result --verbose
-```
-
-The copyright test is skipped. The flake8 and pep257 style checks may report errors on the current sources.
