@@ -1,0 +1,172 @@
+[0.256s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.256s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7f8ed08d22d0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7f8ed08d2090>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7f8ed08d2090>>, mixin_verb=('build',))
+[0.334s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.334s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.334s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.334s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.334s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.335s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.335s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/chirag/Greenswip_autonomy_sprint'
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.381s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.381s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.382s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.382s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.382s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.382s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.382s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.382s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.382s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.383s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.383s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.383s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.383s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.383s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.383s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.383s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.383s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.383s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.384s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.384s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.384s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.384s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.384s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.384s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.384s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.384s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.384s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.384s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.384s] Level 1:colcon.colcon_core.package_identification:_identify(src/helpers) by extensions ['ignore', 'ignore_ament_install']
+[0.385s] Level 1:colcon.colcon_core.package_identification:_identify(src/helpers) by extension 'ignore'
+[0.385s] Level 1:colcon.colcon_core.package_identification:_identify(src/helpers) by extension 'ignore_ament_install'
+[0.385s] Level 1:colcon.colcon_core.package_identification:_identify(src/helpers) by extensions ['colcon_pkg']
+[0.385s] Level 1:colcon.colcon_core.package_identification:_identify(src/helpers) by extension 'colcon_pkg'
+[0.385s] Level 1:colcon.colcon_core.package_identification:_identify(src/helpers) by extensions ['colcon_meta']
+[0.385s] Level 1:colcon.colcon_core.package_identification:_identify(src/helpers) by extension 'colcon_meta'
+[0.385s] Level 1:colcon.colcon_core.package_identification:_identify(src/helpers) by extensions ['ros']
+[0.385s] Level 1:colcon.colcon_core.package_identification:_identify(src/helpers) by extension 'ros'
+[0.390s] DEBUG:colcon.colcon_core.package_identification:Package 'src/helpers' with type 'ros.ament_python' and name 'helpers'
+[0.390s] Level 1:colcon.colcon_core.package_identification:_identify(src/program_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.390s] Level 1:colcon.colcon_core.package_identification:_identify(src/program_bringup) by extension 'ignore'
+[0.390s] Level 1:colcon.colcon_core.package_identification:_identify(src/program_bringup) by extension 'ignore_ament_install'
+[0.391s] Level 1:colcon.colcon_core.package_identification:_identify(src/program_bringup) by extensions ['colcon_pkg']
+[0.391s] Level 1:colcon.colcon_core.package_identification:_identify(src/program_bringup) by extension 'colcon_pkg'
+[0.391s] Level 1:colcon.colcon_core.package_identification:_identify(src/program_bringup) by extensions ['colcon_meta']
+[0.391s] Level 1:colcon.colcon_core.package_identification:_identify(src/program_bringup) by extension 'colcon_meta'
+[0.391s] Level 1:colcon.colcon_core.package_identification:_identify(src/program_bringup) by extensions ['ros']
+[0.391s] Level 1:colcon.colcon_core.package_identification:_identify(src/program_bringup) by extension 'ros'
+[0.392s] DEBUG:colcon.colcon_core.package_identification:Package 'src/program_bringup' with type 'ros.ament_cmake' and name 'program_bringup'
+[0.392s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.392s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.392s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.392s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.392s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.436s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.437s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.446s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 8 installed packages in /home/chirag/roomba/install
+[0.447s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 7 installed packages in /home/chirag/zippy/install
+[0.451s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 434 installed packages in /opt/ros/jazzy
+[0.453s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.566s] Level 5:colcon.colcon_core.verb:set package 'helpers' build argument 'cmake_args' from command line to 'None'
+[0.566s] Level 5:colcon.colcon_core.verb:set package 'helpers' build argument 'cmake_target' from command line to 'None'
+[0.566s] Level 5:colcon.colcon_core.verb:set package 'helpers' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.566s] Level 5:colcon.colcon_core.verb:set package 'helpers' build argument 'cmake_clean_cache' from command line to 'False'
+[0.566s] Level 5:colcon.colcon_core.verb:set package 'helpers' build argument 'cmake_clean_first' from command line to 'False'
+[0.566s] Level 5:colcon.colcon_core.verb:set package 'helpers' build argument 'cmake_force_configure' from command line to 'False'
+[0.566s] Level 5:colcon.colcon_core.verb:set package 'helpers' build argument 'ament_cmake_args' from command line to 'None'
+[0.566s] Level 5:colcon.colcon_core.verb:set package 'helpers' build argument 'catkin_cmake_args' from command line to 'None'
+[0.566s] Level 5:colcon.colcon_core.verb:set package 'helpers' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.567s] DEBUG:colcon.colcon_core.verb:Building package 'helpers' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/chirag/Greenswip_autonomy_sprint/build/helpers', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/chirag/Greenswip_autonomy_sprint/install/helpers', 'merge_install': False, 'path': '/home/chirag/Greenswip_autonomy_sprint/src/helpers', 'symlink_install': False, 'test_result_base': None}
+[0.567s] Level 5:colcon.colcon_core.verb:set package 'program_bringup' build argument 'cmake_args' from command line to 'None'
+[0.567s] Level 5:colcon.colcon_core.verb:set package 'program_bringup' build argument 'cmake_target' from command line to 'None'
+[0.567s] Level 5:colcon.colcon_core.verb:set package 'program_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.567s] Level 5:colcon.colcon_core.verb:set package 'program_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[0.567s] Level 5:colcon.colcon_core.verb:set package 'program_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[0.567s] Level 5:colcon.colcon_core.verb:set package 'program_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[0.567s] Level 5:colcon.colcon_core.verb:set package 'program_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[0.567s] Level 5:colcon.colcon_core.verb:set package 'program_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[0.567s] Level 5:colcon.colcon_core.verb:set package 'program_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.567s] DEBUG:colcon.colcon_core.verb:Building package 'program_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/chirag/Greenswip_autonomy_sprint/build/program_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/chirag/Greenswip_autonomy_sprint/install/program_bringup', 'merge_install': False, 'path': '/home/chirag/Greenswip_autonomy_sprint/src/program_bringup', 'symlink_install': False, 'test_result_base': None}
+[0.568s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.570s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.570s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/chirag/Greenswip_autonomy_sprint/src/helpers' with build type 'ament_python'
+[0.570s] Level 1:colcon.colcon_core.shell:create_environment_hook('helpers', 'ament_prefix_path')
+[0.577s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.578s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/chirag/Greenswip_autonomy_sprint/install/helpers/share/helpers/hook/ament_prefix_path.ps1'
+[0.581s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/chirag/Greenswip_autonomy_sprint/install/helpers/share/helpers/hook/ament_prefix_path.dsv'
+[0.583s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/chirag/Greenswip_autonomy_sprint/install/helpers/share/helpers/hook/ament_prefix_path.sh'
+[0.585s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.585s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.110s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/chirag/Greenswip_autonomy_sprint/src/helpers'
+[1.110s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.111s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.477s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: install_egg_info, editable_wheel, extract_messages, check, egg_info, bdist_egg, sdist, pytest, clean, build_ext, symlink_data, bdist_dumb, rotate, bdist, install, install_headers, easy_install, ptr, install_scripts, init_catalog, build_py, develop, alias, setopt, bdist_rpm, bdist_wheel, compile_catalog, dist_info, build_clib, install_lib, update_catalog, build, install_data, build_scripts, saveopts
+[2.480s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/chirag/Greenswip_autonomy_sprint/src/helpers': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/chirag/Greenswip_autonomy_sprint/build/helpers/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/chirag/Greenswip_autonomy_sprint/install/helpers/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/helpers build --build-base /home/chirag/Greenswip_autonomy_sprint/build/helpers/build install --record /home/chirag/Greenswip_autonomy_sprint/build/helpers/install.log --install-scripts $base/lib/helpers --single-version-externally-managed install_data
+[3.129s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/chirag/Greenswip_autonomy_sprint/src/helpers' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/chirag/Greenswip_autonomy_sprint/build/helpers/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/chirag/Greenswip_autonomy_sprint/install/helpers/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/helpers build --build-base /home/chirag/Greenswip_autonomy_sprint/build/helpers/build install --record /home/chirag/Greenswip_autonomy_sprint/build/helpers/install.log --install-scripts $base/lib/helpers --single-version-externally-managed install_data
+[3.146s] Level 1:colcon.colcon_core.environment:checking '/home/chirag/Greenswip_autonomy_sprint/install/helpers' for CMake module files
+[3.146s] Level 1:colcon.colcon_core.environment:checking '/home/chirag/Greenswip_autonomy_sprint/install/helpers' for CMake config files
+[3.147s] Level 1:colcon.colcon_core.environment:checking '/home/chirag/Greenswip_autonomy_sprint/install/helpers/lib'
+[3.147s] Level 1:colcon.colcon_core.environment:checking '/home/chirag/Greenswip_autonomy_sprint/install/helpers/bin'
+[3.147s] Level 1:colcon.colcon_core.environment:checking '/home/chirag/Greenswip_autonomy_sprint/install/helpers/lib/pkgconfig/helpers.pc'
+[3.147s] Level 1:colcon.colcon_core.environment:checking '/home/chirag/Greenswip_autonomy_sprint/install/helpers/lib/python3.12/site-packages'
+[3.147s] Level 1:colcon.colcon_core.shell:create_environment_hook('helpers', 'pythonpath')
+[3.147s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/chirag/Greenswip_autonomy_sprint/install/helpers/share/helpers/hook/pythonpath.ps1'
+[3.148s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/chirag/Greenswip_autonomy_sprint/install/helpers/share/helpers/hook/pythonpath.dsv'
+[3.148s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/chirag/Greenswip_autonomy_sprint/install/helpers/share/helpers/hook/pythonpath.sh'
+[3.149s] Level 1:colcon.colcon_core.environment:checking '/home/chirag/Greenswip_autonomy_sprint/install/helpers/bin'
+[3.149s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(helpers)
+[3.149s] INFO:colcon.colcon_core.shell:Creating package script '/home/chirag/Greenswip_autonomy_sprint/install/helpers/share/helpers/package.ps1'
+[3.150s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/chirag/Greenswip_autonomy_sprint/install/helpers/share/helpers/package.dsv'
+[3.150s] INFO:colcon.colcon_core.shell:Creating package script '/home/chirag/Greenswip_autonomy_sprint/install/helpers/share/helpers/package.sh'
+[3.151s] INFO:colcon.colcon_core.shell:Creating package script '/home/chirag/Greenswip_autonomy_sprint/install/helpers/share/helpers/package.bash'
+[3.152s] INFO:colcon.colcon_core.shell:Creating package script '/home/chirag/Greenswip_autonomy_sprint/install/helpers/share/helpers/package.zsh'
+[3.153s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/chirag/Greenswip_autonomy_sprint/install/helpers/share/colcon-core/packages/helpers)
+[3.153s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/chirag/Greenswip_autonomy_sprint/src/program_bringup' with build type 'ament_cmake'
+[3.153s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/chirag/Greenswip_autonomy_sprint/src/program_bringup'
+[3.154s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.154s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.166s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/chirag/Greenswip_autonomy_sprint/build/program_bringup': AMENT_PREFIX_PATH=/home/chirag/Greenswip_autonomy_sprint/install/helpers:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/chirag/roomba/install/local_planners:/home/chirag/roomba/install/helpers:/home/chirag/roomba/install/global_planners:/home/chirag/zippy/install/state_estimation:/home/chirag/zippy/install/local_planners:/home/chirag/zippy/install/helpers:/home/chirag/zippy/install/global_planners:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/chirag/Greenswip_autonomy_sprint/install/helpers/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/chirag/Greenswip_autonomy_sprint/src/program_bringup -DCMAKE_INSTALL_PREFIX=/home/chirag/Greenswip_autonomy_sprint/install/program_bringup
+[4.891s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/chirag/Greenswip_autonomy_sprint/build/program_bringup' returned '0': AMENT_PREFIX_PATH=/home/chirag/Greenswip_autonomy_sprint/install/helpers:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/chirag/roomba/install/local_planners:/home/chirag/roomba/install/helpers:/home/chirag/roomba/install/global_planners:/home/chirag/zippy/install/state_estimation:/home/chirag/zippy/install/local_planners:/home/chirag/zippy/install/helpers:/home/chirag/zippy/install/global_planners:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/chirag/Greenswip_autonomy_sprint/install/helpers/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/chirag/Greenswip_autonomy_sprint/src/program_bringup -DCMAKE_INSTALL_PREFIX=/home/chirag/Greenswip_autonomy_sprint/install/program_bringup
+[4.892s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/chirag/Greenswip_autonomy_sprint/build/program_bringup': AMENT_PREFIX_PATH=/home/chirag/Greenswip_autonomy_sprint/install/helpers:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/chirag/roomba/install/local_planners:/home/chirag/roomba/install/helpers:/home/chirag/roomba/install/global_planners:/home/chirag/zippy/install/state_estimation:/home/chirag/zippy/install/local_planners:/home/chirag/zippy/install/helpers:/home/chirag/zippy/install/global_planners:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/chirag/Greenswip_autonomy_sprint/install/helpers/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/chirag/Greenswip_autonomy_sprint/build/program_bringup -- -j8 -l8
+[4.947s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/chirag/Greenswip_autonomy_sprint/build/program_bringup' returned '0': AMENT_PREFIX_PATH=/home/chirag/Greenswip_autonomy_sprint/install/helpers:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/chirag/roomba/install/local_planners:/home/chirag/roomba/install/helpers:/home/chirag/roomba/install/global_planners:/home/chirag/zippy/install/state_estimation:/home/chirag/zippy/install/local_planners:/home/chirag/zippy/install/helpers:/home/chirag/zippy/install/global_planners:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/chirag/Greenswip_autonomy_sprint/install/helpers/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/chirag/Greenswip_autonomy_sprint/build/program_bringup -- -j8 -l8
+[4.962s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/chirag/Greenswip_autonomy_sprint/build/program_bringup': AMENT_PREFIX_PATH=/home/chirag/Greenswip_autonomy_sprint/install/helpers:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/chirag/roomba/install/local_planners:/home/chirag/roomba/install/helpers:/home/chirag/roomba/install/global_planners:/home/chirag/zippy/install/state_estimation:/home/chirag/zippy/install/local_planners:/home/chirag/zippy/install/helpers:/home/chirag/zippy/install/global_planners:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/chirag/Greenswip_autonomy_sprint/install/helpers/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/chirag/Greenswip_autonomy_sprint/build/program_bringup
+[4.975s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/chirag/Greenswip_autonomy_sprint/build/program_bringup' returned '1': AMENT_PREFIX_PATH=/home/chirag/Greenswip_autonomy_sprint/install/helpers:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/chirag/roomba/install/local_planners:/home/chirag/roomba/install/helpers:/home/chirag/roomba/install/global_planners:/home/chirag/zippy/install/state_estimation:/home/chirag/zippy/install/local_planners:/home/chirag/zippy/install/helpers:/home/chirag/zippy/install/global_planners:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/chirag/Greenswip_autonomy_sprint/install/helpers/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/chirag/Greenswip_autonomy_sprint/build/program_bringup
+[4.976s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(program_bringup)
+[4.976s] Level 1:colcon.colcon_core.environment:checking '/home/chirag/Greenswip_autonomy_sprint/install/program_bringup' for CMake module files
+[4.977s] Level 1:colcon.colcon_core.environment:checking '/home/chirag/Greenswip_autonomy_sprint/install/program_bringup' for CMake config files
+[4.977s] Level 1:colcon.colcon_core.environment:checking '/home/chirag/Greenswip_autonomy_sprint/install/program_bringup/bin'
+[4.977s] Level 1:colcon.colcon_core.environment:checking '/home/chirag/Greenswip_autonomy_sprint/install/program_bringup/lib/pkgconfig/program_bringup.pc'
+[4.977s] Level 1:colcon.colcon_core.environment:checking '/home/chirag/Greenswip_autonomy_sprint/install/program_bringup/lib/python3.12/site-packages'
+[4.977s] Level 1:colcon.colcon_core.environment:checking '/home/chirag/Greenswip_autonomy_sprint/install/program_bringup/bin'
+[4.978s] INFO:colcon.colcon_core.shell:Creating package script '/home/chirag/Greenswip_autonomy_sprint/install/program_bringup/share/program_bringup/package.ps1'
+[4.978s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/chirag/Greenswip_autonomy_sprint/install/program_bringup/share/program_bringup/package.dsv'
+[4.978s] INFO:colcon.colcon_core.shell:Creating package script '/home/chirag/Greenswip_autonomy_sprint/install/program_bringup/share/program_bringup/package.sh'
+[4.979s] INFO:colcon.colcon_core.shell:Creating package script '/home/chirag/Greenswip_autonomy_sprint/install/program_bringup/share/program_bringup/package.bash'
+[4.979s] INFO:colcon.colcon_core.shell:Creating package script '/home/chirag/Greenswip_autonomy_sprint/install/program_bringup/share/program_bringup/package.zsh'
+[4.979s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/chirag/Greenswip_autonomy_sprint/install/program_bringup/share/colcon-core/packages/program_bringup)
+[4.990s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[4.990s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[4.990s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '1'
+[4.990s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[5.018s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[5.018s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[5.018s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[5.036s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[5.036s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/chirag/Greenswip_autonomy_sprint/install/local_setup.ps1'
+[5.038s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/chirag/Greenswip_autonomy_sprint/install/_local_setup_util_ps1.py'
+[5.039s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/chirag/Greenswip_autonomy_sprint/install/setup.ps1'
+[5.042s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/chirag/Greenswip_autonomy_sprint/install/local_setup.sh'
+[5.042s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/chirag/Greenswip_autonomy_sprint/install/_local_setup_util_sh.py'
+[5.043s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/chirag/Greenswip_autonomy_sprint/install/setup.sh'
+[5.044s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/chirag/Greenswip_autonomy_sprint/install/local_setup.bash'
+[5.045s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/chirag/Greenswip_autonomy_sprint/install/setup.bash'
+[5.046s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/chirag/Greenswip_autonomy_sprint/install/local_setup.zsh'
+[5.047s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/chirag/Greenswip_autonomy_sprint/install/setup.zsh'

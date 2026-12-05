@@ -1,0 +1,5 @@
+source;share/program_bringup/local_setup.bash
+source;share/program_bringup/local_setup.dsv
+source;share/program_bringup/local_setup.ps1
+source;share/program_bringup/local_setup.sh
+source;share/program_bringup/local_setup.zsh
