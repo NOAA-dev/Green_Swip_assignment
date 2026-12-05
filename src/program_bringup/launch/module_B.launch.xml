@@ -1,0 +1,11 @@
+<launch>
+
+
+  <arg name="video_path" default="/home/chirag/Greenswip_autonomy_sprint/src/sample_path.mp4"/>
+
+  <node pkg="helpers" exec="vision_control" name="vision_control_node" output="screen">
+    <param name="video_path" value="$(var video_path)"/>
+  </node>
+
+
+</launch>
